@@ -1,0 +1,186 @@
+!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+ 
+    <title>Oficina Virtual 3D MEBOG</title>
+ 
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #0b1c2e;
+            color: white;
+            text-align: center;
+        }
+ 
+        header {
+            background: #123b56;
+            padding: 30px 15px;
+        }
+ 
+        h1 {
+            color: #70eaff;
+        }
+ 
+        main {
+            max-width: 1000px;
+            margin: auto;
+            padding: 25px 15px;
+        }
+ 
+        .modulos {
+            display: grid;
+            grid-template-columns:
+                repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+ 
+        .modulo {
+            background: #1b3b53;
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid #36728f;
+        }
+ 
+        button {
+            padding: 12px 20px;
+            background: #087f96;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+ 
+        button:hover {
+            background: #0da7bd;
+        }
+ 
+        #resultado {
+            margin-top: 25px;
+            padding: 20px;
+            background: #17374d;
+            border-radius: 10px;
+        }
+ 
+        footer {
+            padding: 20px;
+            color: #b8cedd;
+        }
+    </style>
+</head>
+ 
+<body>
+ 
+<header>
+    <h1>🏢 OFICINA VIRTUAL 3D MEBOG</h1>
+    <p>Plataforma de Gestión Documental y Administrativa</p>
+    <p>Versión de demostración</p>
+</header>
+ 
+<main>
+ 
+    <h2>Bienvenido a la Oficina Virtual MEBOG</h2>
+ 
+    <p>
+        Selecciona uno de los módulos disponibles.
+    </p>
+ 
+    <section class="modulos">
+ 
+        <div class="modulo">
+            <h3>📁 Inventarios FUID</h3>
+            <p>Organización y control documental.</p>
+            <button onclick="abrirModulo('FUID')">
+                Ingresar
+            </button>
+        </div>
+ 
+        <div class="modulo">
+            <h3>📦 Archivo Intermedio</h3>
+            <p>Administración y custodia documental.</p>
+            <button onclick="abrirModulo('Archivo Intermedio')">
+                Ingresar
+            </button>
+        </div>
+ 
+        <div class="modulo">
+            <h3>📊 GEPOL</h3>
+            <p>Seguimiento documental.</p>
+            <button onclick="abrirModulo('GEPOL')">
+                Ingresar
+            </button>
+        </div>
+ 
+        <div class="modulo">
+            <h3>🔐 Acceso a la Información</h3>
+            <p>Consulta y protección de información.</p>
+            <button onclick="abrirModulo('Acceso a la Información')">
+                Ingresar
+            </button>
+        </div>
+ 
+        <div class="modulo">
+            <h3>🌡️ Conservación Documental</h3>
+            <p>Sistema Integrado de Conservación.</p>
+            <button onclick="abrirModulo('Conservación')">
+                Ingresar
+            </button>
+        </div>
+ 
+        <div class="modulo">
+            <h3>🤖 Asistente Virtual</h3>
+            <p>Orientación sobre gestión documental.</p>
+            <button onclick="abrirModulo('Asistente Virtual')">
+                Ingresar
+            </button>
+        </div>
+ 
+    </section>
+ 
+    <div id="resultado" aria-live="polite">
+        Selecciona un módulo para comenzar.
+    </div>
+ 
+</main>
+ 
+<footer>
+    Oficina Virtual 3D MEBOG
+    <br>
+    Prototipo de demostración con datos ficticios.
+</footer>
+ 
+<script>
+ 
+function abrirModulo(nombre) {
+ 
+    document.getElementById("resultado").textContent =
+        "Has seleccionado el módulo: " + nombre +
+        ". Su integración funcional está pendiente.";
+ 
+}
+ 
+</script>
+ 
+</body>
+</html>
+3. Guarda los cambios
+Haz clic en Commit changes.
+Escribe como descripción:
+Creación de la página principal Oficina Virtual 3D MEBOG
+Confirma nuevamente con Commit changes.
+✅ Resultado esperado
+Tu repositorio tendrá:
+README.md
+index.html
+Importante: este código crea una página inicial de navegación, no el edificio 3D completo. Los botones identifican los módulos, pero todavía no abren las herramientas interactivas que desarrollamos anteriormente.
+🚀 PASO 4. Publicar con GitHub Pages
+Cuando hayas guardado el archivo:
+Entra en Settings.
+Selecciona Pages en el menú lateral.
+En Build and deployment, selecciona Deploy from a branch.
+En Branch, selecciona main.
+Selecciona la carpeta / (root).
+Haz clic en Save.
